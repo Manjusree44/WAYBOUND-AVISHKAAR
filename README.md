@@ -1,5 +1,4 @@
-# WAYBOUND – Run Guide for Panel Members
-
+# WAYBOUND – 
 ## 1. Project Overview
 WAYBOUND is a tourism discovery platform that helps users discover destinations, local food, GI-tagged products, cultural experiences and hidden gems across India.
 
